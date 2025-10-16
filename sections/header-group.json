@@ -1,0 +1,110 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "header",
+  "name": "t:sections.refactor_words.labels.header_group",
+  "sections": {
+    "announcement_bar_FgMRd4": {
+      "type": "announcement-bar",
+      "blocks": {
+        "content_FQpabY": {
+          "type": "content",
+          "settings": {
+            "text": "Write an important announcement here",
+            "link": "",
+            "target": false
+          }
+        }
+      },
+      "block_order": [
+        "content_FQpabY"
+      ],
+      "name": "t:sections.announcement-bar.name",
+      "settings": {
+        "visibility": "all",
+        "show_locale_selector": true,
+        "show_country_selector": true,
+        "show_social_icons": true,
+        "bar_bgcolor": "#8c3565",
+        "bar_txtcolor": "#ffffff"
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "header-0": {
+          "type": "store-selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "header-1": {
+          "type": "info",
+          "disabled": true,
+          "settings": {
+            "caption": "Special perks",
+            "title": "The Wine Club",
+            "link": "",
+            "link_type": "_self",
+            "icon": "store"
+          }
+        },
+        "db1643d0-4f30-44b4-bcf0-4b956f7ba6d2": {
+          "type": "info",
+          "disabled": true,
+          "settings": {
+            "caption": "Get in touch",
+            "title": "CONTACT US",
+            "link": "",
+            "link_type": "_self",
+            "icon": "map-marker"
+          }
+        }
+      },
+      "block_order": [
+        "header-0",
+        "header-1",
+        "db1643d0-4f30-44b4-bcf0-4b956f7ba6d2"
+      ],
+      "settings": {
+        "logo_src": "shopify://shop_images/Artboard_24_4x_fc24abaa-4524-4e51-8233-b1832b6fbde7.png",
+        "logo_height": 77,
+        "logo_mobile_src": "shopify://shop_images/Artboard_24_4x_fc24abaa-4524-4e51-8233-b1832b6fbde7.png",
+        "logo_mobile_height": 50,
+        "main_linklist": "customer-account-main-menu",
+        "show_search": false,
+        "sticky_header": true,
+        "header_absolute_homepage": false,
+        "header_absolute_collection": false,
+        "header_absolute_custom": "",
+        "color_text_header": "#ffffff",
+        "color_background_header_bottom": "#8c3565",
+        "site_nav_background_color": "rgba(0,0,0,0)",
+        "site_nav_text_color": "#ffffff",
+        "site_nav_active_text_color": "#000000",
+        "site_nav_submenu_text_color": "#000000",
+        "site_nav_submenu_hover_color": "#ffffff",
+        "site_nav_hover_color": "#ffffff",
+        "site_nav_padding_horizontal": 20,
+        "site_nav_padding_vertical": 15,
+        "site_nav_position": "center",
+        "logo_src_transparent": "shopify://shop_images/Asset_2.png",
+        "select_header_actions_on_mobile": "show_on_homepage",
+        "show_header_actions": false,
+        "show_locale_selector": false,
+        "show_country_selector": false,
+        "show_social_icons": false
+      }
+    }
+  },
+  "order": [
+    "announcement_bar_FgMRd4",
+    "header"
+  ]
+}

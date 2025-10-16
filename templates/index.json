@@ -1,0 +1,1303 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "flex_slideshow_RJBww7": {
+      "type": "flex-slideshow",
+      "blocks": {
+        "slide_image_MnWFET": {
+          "type": "_slide-image",
+          "settings": {
+            "video": "shopify://files/videos/4120588-uhd_2560_1440_30fps.mp4",
+            "link": "",
+            "open_in_new_window": false,
+            "color_background_main": "rgba(0,0,0,0)",
+            "color_text_main": "#ffffff"
+          },
+          "blocks": {
+            "empty_space_jWxAc7": {
+              "type": "empty-space",
+              "settings": {
+                "height": "0"
+              },
+              "blocks": {}
+            },
+            "empty_space_DXxry8": {
+              "type": "empty-space",
+              "settings": {
+                "height": "0"
+              },
+              "blocks": {}
+            },
+            "empty_space_zbzVmG": {
+              "type": "empty-space",
+              "settings": {
+                "height": "0"
+              },
+              "blocks": {}
+            },
+            "heading_tNgr7f": {
+              "type": "heading",
+              "settings": {
+                "heading": "Every Leaf, A Story of Craft & Care",
+                "title_size": "h3",
+                "line_height": "default",
+                "text_color": "rgba(0,0,0,0)",
+                "seo_h_tag": "h3"
+              },
+              "blocks": {}
+            },
+            "caption_fAKtRN": {
+              "type": "caption",
+              "settings": {
+                "caption": "Handpicked teas for the modern connoisseur. Crafted with tradition, savored in the now.",
+                "text_size": "regular",
+                "text_background_color": "rgba(0,0,0,0)",
+                "text_color": "rgba(0,0,0,0)"
+              },
+              "blocks": {}
+            },
+            "content_group_NqBkAN": {
+              "type": "content-group",
+              "disabled": true,
+              "settings": {
+                "spacing": "small"
+              },
+              "blocks": {
+                "button_F4JV3U": {
+                  "type": "button",
+                  "settings": {
+                    "button_label": "",
+                    "link": "",
+                    "open_in_new_window": false,
+                    "button_size": "large",
+                    "button_style": "solid",
+                    "color_text_buttons": "rgba(0,0,0,0)",
+                    "color_accent_buttons": "#933a64"
+                  },
+                  "blocks": {}
+                },
+                "button_HKqFDh": {
+                  "type": "button",
+                  "settings": {
+                    "button_label": "CTA 2",
+                    "link": "",
+                    "open_in_new_window": false,
+                    "button_size": "large",
+                    "button_style": "outline",
+                    "color_text_buttons": "#ffffff",
+                    "color_accent_buttons": "#ffa000"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "button_F4JV3U",
+                "button_HKqFDh"
+              ]
+            }
+          },
+          "block_order": [
+            "empty_space_jWxAc7",
+            "empty_space_DXxry8",
+            "empty_space_zbzVmG",
+            "heading_tNgr7f",
+            "caption_fAKtRN",
+            "content_group_NqBkAN"
+          ]
+        }
+      },
+      "block_order": [
+        "slide_image_MnWFET"
+      ],
+      "settings": {
+        "desktop_height": "100vh",
+        "mobile_height": "80vh",
+        "is_auto_height": false,
+        "autorotate_enable": false,
+        "autorotate_interval": 5,
+        "alignment": "horizontal-center align-content--vertical-middle",
+        "width": "100",
+        "spacing": "xlarge",
+        "is_fullwidth": true,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "color_hide_borders": true,
+        "color_hide_shadow": true,
+        "disable_parallax": false,
+        "section_visibility": "always"
+      }
+    },
+    "featured-collection": {
+      "type": "featured-collection",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "rating_Rhz4xi": {
+          "type": "rating",
+          "settings": {}
+        },
+        "25605c0a-db53-4fcc-b95f-df350a67c589": {
+          "type": "quick_buy",
+          "settings": {}
+        },
+        "0732fb3a-f464-4724-9427-62214bde5409": {
+          "type": "local_availability",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "rating_Rhz4xi",
+        "25605c0a-db53-4fcc-b95f-df350a67c589",
+        "0732fb3a-f464-4724-9427-62214bde5409"
+      ],
+      "settings": {
+        "heading": "Not Just Tea. A Ritual",
+        "subheading": " Our teas aren’t commodities. They’re narratives steeped in culture, curated from the finest gardens, and designed to transform every sip into an experience.",
+        "show_view_all": true,
+        "section_heading_layout": "section-heading--center",
+        "style": "slider",
+        "layout_desktop": "three-columns",
+        "layout_mobile": "grid-palm-1",
+        "products_number": 6,
+        "collection": "frontpage",
+        "collection_1": "",
+        "collection_2": "",
+        "collection_3": "",
+        "color_background_main": "rgba(0,0,0,0)",
+        "color_text_main": "rgba(0,0,0,0)",
+        "color_button_main": "#000000",
+        "color_borders_main": "rgba(0,0,0,0)",
+        "color_shadow_main": "rgba(0,0,0,0)",
+        "color_hide_borders": false,
+        "color_hide_shadow": false,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "flex_grid_gXtjyj": {
+      "type": "flex-grid",
+      "blocks": {
+        "grid_text_jgqATc": {
+          "type": "_grid-text",
+          "settings": {
+            "image": "shopify://shop_images/peppermint-tea-glass-ready-drink.jpg",
+            "link": "",
+            "open_in_new_window": false,
+            "alignment": "horizontal-center align-content--vertical-middle",
+            "width": "60%",
+            "column_desktop": 12,
+            "row_desktop": 2,
+            "hide_on_mobile": false,
+            "column_mobile": "2",
+            "row_mobile": "2",
+            "color_background_main": "#bebab1",
+            "color_text_main": "#ffffff",
+            "color_hide_borders": true,
+            "color_hide_shadow": false
+          },
+          "blocks": {
+            "heading_gmqNCa": {
+              "type": "heading",
+              "settings": {
+                "heading": "From Garden to Cup",
+                "title_size": "h2",
+                "line_height": "small",
+                "text_color": "rgba(0,0,0,0)",
+                "seo_h_tag": "span"
+              },
+              "blocks": {}
+            },
+            "caption_Q8bJfk": {
+              "type": "caption",
+              "settings": {
+                "caption": " We work directly with growers, blending heritage techniques with modern refinement. Every tin tells a story, from the leaf’s origin to your teacup.",
+                "text_size": "large",
+                "text_background_color": "rgba(0,0,0,0)",
+                "text_color": "rgba(0,0,0,0)"
+              },
+              "blocks": {}
+            },
+            "button_yDkDBL": {
+              "type": "button",
+              "settings": {
+                "button_label": "EXPLORE",
+                "link": "",
+                "open_in_new_window": false,
+                "button_size": "large",
+                "button_style": "outline",
+                "color_text_buttons": "rgba(0,0,0,0)",
+                "color_accent_buttons": "#ffa000"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_gmqNCa",
+            "caption_Q8bJfk",
+            "button_yDkDBL"
+          ]
+        }
+      },
+      "block_order": [
+        "grid_text_jgqATc"
+      ],
+      "settings": {
+        "heading": "",
+        "subheading": "",
+        "section_heading_layout": "section-heading--left",
+        "card_height": 5,
+        "card_height_mobile": 3,
+        "is_fullwidth": true,
+        "no_gap": false,
+        "spacing": "large",
+        "gutter_size": "regular",
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "flex_grid_WBE7X6": {
+      "type": "flex-grid",
+      "blocks": {
+        "grid_text_a8Pjni": {
+          "type": "_grid-text",
+          "settings": {
+            "link": "",
+            "open_in_new_window": false,
+            "alignment": "horizontal-left align-content--vertical-bottom",
+            "width": "90%",
+            "column_desktop": 6,
+            "row_desktop": 3,
+            "hide_on_mobile": false,
+            "column_mobile": "2",
+            "row_mobile": "2",
+            "color_background_main": "#f6d5a1",
+            "color_text_main": "#f6d5a1",
+            "color_hide_borders": true,
+            "color_hide_shadow": false
+          },
+          "blocks": {
+            "caption_RD8q3M": {
+              "type": "caption",
+              "settings": {
+                "caption": "Floral",
+                "text_size": "regular",
+                "text_background_color": "rgba(0,0,0,0)",
+                "text_color": "rgba(0,0,0,0)"
+              },
+              "blocks": {}
+            },
+            "heading_Qtm3zP": {
+              "type": "heading",
+              "settings": {
+                "heading": "Fragrant brews with notes of jasmine, rose, and chamomile.",
+                "title_size": "h4",
+                "line_height": "default",
+                "text_color": "rgba(0,0,0,0)",
+                "seo_h_tag": "span"
+              },
+              "blocks": {}
+            },
+            "empty_space_ejYGxC": {
+              "type": "empty-space",
+              "settings": {
+                "height": "0"
+              },
+              "blocks": {}
+            },
+            "button_mTktGx": {
+              "type": "button",
+              "settings": {
+                "button_label": "Shop Floral Teas",
+                "link": "",
+                "open_in_new_window": false,
+                "button_size": "regular",
+                "button_style": "outline",
+                "color_text_buttons": "rgba(0,0,0,0)",
+                "color_accent_buttons": "#f6d5a1"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "caption_RD8q3M",
+            "heading_Qtm3zP",
+            "empty_space_ejYGxC",
+            "button_mTktGx"
+          ]
+        },
+        "grid_text_VRePNW": {
+          "type": "_grid-text",
+          "settings": {
+            "link": "",
+            "open_in_new_window": false,
+            "alignment": "horizontal-left align-content--vertical-bottom",
+            "width": "90%",
+            "column_desktop": 6,
+            "row_desktop": 3,
+            "hide_on_mobile": false,
+            "column_mobile": "2",
+            "row_mobile": "2",
+            "color_background_main": "#933a64",
+            "color_text_main": "#f6d5a1",
+            "color_hide_borders": true,
+            "color_hide_shadow": false
+          },
+          "blocks": {
+            "caption_VcWQH7": {
+              "type": "caption",
+              "settings": {
+                "caption": "Fruity",
+                "text_size": "regular",
+                "text_background_color": "rgba(0,0,0,0)",
+                "text_color": "rgba(0,0,0,0)"
+              },
+              "blocks": {}
+            },
+            "heading_8MC4NW": {
+              "type": "heading",
+              "settings": {
+                "heading": "Bright infusions of berries, citrus, and tropical fruits.",
+                "title_size": "h4",
+                "line_height": "default",
+                "text_color": "rgba(0,0,0,0)",
+                "seo_h_tag": "span"
+              },
+              "blocks": {}
+            },
+            "empty_space_hycUBh": {
+              "type": "empty-space",
+              "settings": {
+                "height": "0"
+              },
+              "blocks": {}
+            },
+            "button_xeATRC": {
+              "type": "button",
+              "settings": {
+                "button_label": "Shop Fruity Teas",
+                "link": "",
+                "open_in_new_window": false,
+                "button_size": "regular",
+                "button_style": "outline",
+                "color_text_buttons": "rgba(0,0,0,0)",
+                "color_accent_buttons": "#ffa000"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "caption_VcWQH7",
+            "heading_8MC4NW",
+            "empty_space_hycUBh",
+            "button_xeATRC"
+          ]
+        },
+        "grid_text_DN9pYc": {
+          "type": "_grid-text",
+          "settings": {
+            "link": "",
+            "open_in_new_window": false,
+            "alignment": "horizontal-left align-content--vertical-bottom",
+            "width": "90%",
+            "column_desktop": 12,
+            "row_desktop": 3,
+            "hide_on_mobile": false,
+            "column_mobile": "2",
+            "row_mobile": "2",
+            "color_background_main": "#933a64",
+            "color_text_main": "#f6d5a1",
+            "color_hide_borders": true,
+            "color_hide_shadow": false
+          },
+          "blocks": {
+            "caption_AQrWYK": {
+              "type": "caption",
+              "settings": {
+                "caption": "Sweet & Smooth",
+                "text_size": "regular",
+                "text_background_color": "rgba(0,0,0,0)",
+                "text_color": "rgba(0,0,0,0)"
+              },
+              "blocks": {}
+            },
+            "heading_wQGgxV": {
+              "type": "heading",
+              "settings": {
+                "heading": "Soft, mellow teas with natural sweetness and lingering finish.",
+                "title_size": "h4",
+                "line_height": "default",
+                "text_color": "rgba(0,0,0,0)",
+                "seo_h_tag": "span"
+              },
+              "blocks": {}
+            },
+            "empty_space_qQpLbn": {
+              "type": "empty-space",
+              "settings": {
+                "height": "0"
+              },
+              "blocks": {}
+            },
+            "button_4X8Eea": {
+              "type": "button",
+              "settings": {
+                "button_label": "Shop Smooth Teas",
+                "link": "",
+                "open_in_new_window": false,
+                "button_size": "regular",
+                "button_style": "outline",
+                "color_text_buttons": "rgba(0,0,0,0)",
+                "color_accent_buttons": "#ffa000"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "caption_AQrWYK",
+            "heading_wQGgxV",
+            "empty_space_qQpLbn",
+            "button_4X8Eea"
+          ]
+        }
+      },
+      "block_order": [
+        "grid_text_a8Pjni",
+        "grid_text_VRePNW",
+        "grid_text_DN9pYc"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Shop by taste notes ",
+        "subheading": "",
+        "section_heading_layout": "section-heading--center",
+        "card_height": 3,
+        "card_height_mobile": 3,
+        "is_fullwidth": false,
+        "no_gap": false,
+        "spacing": "small",
+        "gutter_size": "large",
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "marquee_EBWWPL": {
+      "type": "marquee",
+      "blocks": {
+        "text_UBEqwd": {
+          "type": "text",
+          "settings": {
+            "marquee_text": "Your next favorite bottle is just a <em>click</em> away →"
+          }
+        },
+        "text_4UtEAg": {
+          "type": "text",
+          "settings": {
+            "marquee_text": "<a href=\"/collections/all\" title=\"All products\"><strong>CLICK</strong></a>"
+          }
+        }
+      },
+      "block_order": [
+        "text_UBEqwd",
+        "text_4UtEAg"
+      ],
+      "disabled": true,
+      "name": "t:sections.local-extra-words.sections.marquee.name",
+      "settings": {
+        "scroll_direction": "left",
+        "speed": 150,
+        "pause_on_hover": true,
+        "horizontal_space": "0.7",
+        "text_size": "200",
+        "remove_top_margin": false,
+        "remove_bottom_margin": false,
+        "color_background_main": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "color_text_main": "#917e49",
+        "section_visibility": "always"
+      }
+    },
+    "abfa230d-50b4-4cc2-aa0e-1f44cc2cadc5": {
+      "type": "collection-list",
+      "blocks": {
+        "template--17735872774444__abfa230d-50b4-4cc2-aa0e-1f44cc2cadc5-16747180826d9b0ac8-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "rose",
+            "image": "shopify://shop_images/715c55f0-57bd-4a6e-8457-0326ebf78810-removebg-preview_98d2881d-4ec2-4e7c-a7fe-526607677e3e.png"
+          }
+        },
+        "template--17735872774444__abfa230d-50b4-4cc2-aa0e-1f44cc2cadc5-16747180826d9b0ac8-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "red",
+            "image": "shopify://shop_images/715c55f0-57bd-4a6e-8457-0326ebf78810-removebg-preview_98d2881d-4ec2-4e7c-a7fe-526607677e3e.png"
+          }
+        },
+        "755acfa4-e6f0-4631-8ca5-ad908f3ef9e3": {
+          "type": "collection",
+          "settings": {
+            "collection": "white",
+            "image": "shopify://shop_images/161b2f563804786248bdfdc68c07dd5b-removebg-preview_1fa14663-da5c-4bcd-bec8-d7f53b96b48e.png"
+          }
+        },
+        "e1d46fd7-1019-4b77-893b-c6bf057613da": {
+          "type": "collection",
+          "settings": {
+            "collection": "sparkling",
+            "image": "shopify://shop_images/161b2f563804786248bdfdc68c07dd5b-removebg-preview_1fa14663-da5c-4bcd-bec8-d7f53b96b48e.png"
+          }
+        },
+        "aa886d3a-5b6b-4d47-b8c5-260b81bf0c9f": {
+          "type": "collection",
+          "settings": {
+            "collection": "not-wine"
+          }
+        }
+      },
+      "block_order": [
+        "template--17735872774444__abfa230d-50b4-4cc2-aa0e-1f44cc2cadc5-16747180826d9b0ac8-1",
+        "template--17735872774444__abfa230d-50b4-4cc2-aa0e-1f44cc2cadc5-16747180826d9b0ac8-0",
+        "755acfa4-e6f0-4631-8ca5-ad908f3ef9e3",
+        "e1d46fd7-1019-4b77-893b-c6bf057613da",
+        "aa886d3a-5b6b-4d47-b8c5-260b81bf0c9f"
+      ],
+      "settings": {
+        "heading": " Strong, robust brews for a powerful cup.",
+        "subheading": "",
+        "show_view_all": false,
+        "section_heading_layout": "section-heading--center",
+        "style": "slider",
+        "layout": "grid-4 grid-lap-3 grid-palm-2",
+        "image_aspect_ratio": "0.666667",
+        "collection_style": "card",
+        "title_size": "small",
+        "show_count": false,
+        "color_background_main": "#eae9e4",
+        "color_text_main": "rgba(0,0,0,0)",
+        "color_borders_main": "rgba(0,0,0,0)",
+        "color_shadow_main": "rgba(0,0,0,0)",
+        "color_hide_borders": true,
+        "color_hide_shadow": false,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "0041ce80-adec-4e21-8d11-f6f18343a1dc": {
+      "type": "shop-the-look",
+      "blocks": {
+        "template--17735872774444__0041ce80-adec-4e21-8d11-f6f18343a1dc-167869268699172f8e-0": {
+          "type": "price",
+          "settings": {}
+        },
+        "template--17735872774444__0041ce80-adec-4e21-8d11-f6f18343a1dc-167869268699172f8e-1": {
+          "type": "title",
+          "settings": {}
+        },
+        "local_availability_akAw4y": {
+          "type": "local_availability",
+          "settings": {}
+        },
+        "space_xtPnpa": {
+          "type": "space",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--17735872774444__0041ce80-adec-4e21-8d11-f6f18343a1dc-167869268699172f8e-0",
+        "template--17735872774444__0041ce80-adec-4e21-8d11-f6f18343a1dc-167869268699172f8e-1",
+        "local_availability_akAw4y",
+        "space_xtPnpa"
+      ],
+      "settings": {
+        "heading": "Red Wine Selection",
+        "subheading": "Only our best wines",
+        "section_heading_layout": "section-heading--center",
+        "image": "shopify://shop_images/161b2f563804786248bdfdc68c07dd5b-removebg-preview_1fa14663-da5c-4bcd-bec8-d7f53b96b48e.png",
+        "product_list": [
+          "premium-tea-4",
+          "premium-tea-3"
+        ],
+        "color_background_main": "#d7d4ca",
+        "color_borders_main": "rgba(0,0,0,0)",
+        "color_hide_borders": true,
+        "color_hide_shadow": false,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "image_wnng7N": {
+      "type": "image",
+      "name": "t:sections.local-extra-words.sections.image-section.name",
+      "settings": {
+        "link": "",
+        "open_in_new_window": false,
+        "image_size": "large",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "section_visibility": "always"
+      }
+    },
+    "text_columns_images_LpMnAW": {
+      "type": "text-columns-images",
+      "blocks": {
+        "image_zp6n4W": {
+          "type": "image",
+          "settings": {
+            "title": "Shipping",
+            "caption": "Useful information about your shipping details",
+            "link": "",
+            "open_in_new_window": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_RYKUdY": {
+          "type": "image",
+          "settings": {
+            "title": "Returns",
+            "caption": "Show how much time customers have for testing your products",
+            "link": "",
+            "open_in_new_window": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_pi4h8Q": {
+          "type": "image",
+          "settings": {
+            "title": "Pickup",
+            "caption": "Let your customers know about local pickup",
+            "link": "",
+            "open_in_new_window": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_hQEBUY": {
+          "type": "image",
+          "settings": {
+            "title": "Brand",
+            "caption": "Write your brand story and journey",
+            "link": "",
+            "open_in_new_window": false,
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_fUztKd": {
+          "type": "image",
+          "settings": {
+            "title": "Text with image",
+            "caption": "Introduce your brand",
+            "link": "",
+            "open_in_new_window": false,
+            "seo_h_tag": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "image_zp6n4W",
+        "image_RYKUdY",
+        "image_pi4h8Q",
+        "image_hQEBUY",
+        "image_fUztKd"
+      ],
+      "name": "t:sections.text-columns-with-images.name",
+      "settings": {
+        "heading": "Shop by concern",
+        "subheading": "Share your best offers",
+        "section_heading_layout": "section-heading--left",
+        "style": "slider",
+        "layout": "grid-4 grid-portable-3 grid-lap-2",
+        "border_radius": 200,
+        "inherit_card_design": false,
+        "color_background_main": "rgba(0,0,0,0)",
+        "color_text_main": "rgba(0,0,0,0)",
+        "color_accent_main": "rgba(0,0,0,0)",
+        "color_borders_main": "rgba(0,0,0,0)",
+        "color_shadow_main": "rgba(0,0,0,0)",
+        "color_hide_borders": false,
+        "color_hide_shadow": false,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0": {
+      "type": "featured-product",
+      "blocks": {
+        "space_NPAUR8": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_KxaMiX": {
+          "type": "space",
+          "settings": {}
+        },
+        "space_q6gQkz": {
+          "type": "space",
+          "settings": {}
+        },
+        "vendor_t8HaN7": {
+          "type": "vendor",
+          "settings": {
+            "text_size": "text-size--regular"
+          }
+        },
+        "template--17735872774444__b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0-16786394951c28a51f-0": {
+          "type": "title",
+          "settings": {
+            "seo_h_tag": "h2"
+          }
+        },
+        "936c65b8-79c9-4814-9cd5-e8e531cd0faa": {
+          "type": "space",
+          "settings": {}
+        },
+        "description_CNyJNh": {
+          "type": "description",
+          "settings": {
+            "heading": "",
+            "subtitle": "",
+            "tooltip_info": "",
+            "collapsible": false,
+            "opened_by_default": false,
+            "layout": "compact",
+            "text_color": "rgba(0,0,0,0)",
+            "bg_color": "rgba(0,0,0,0)",
+            "darken_header": false
+          }
+        },
+        "space_xYFyi4": {
+          "type": "space",
+          "settings": {}
+        },
+        "template--17735872774444__b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0-16786394951c28a51f-2": {
+          "type": "variant_picker",
+          "settings": {
+            "variants_style": "radio",
+            "show_quantities": "no",
+            "inventory_color_low": "rgba(0,0,0,0)",
+            "inventory_color_enough": "rgba(0,0,0,0)",
+            "inventory_color_out": "rgba(0,0,0,0)"
+          }
+        },
+        "0acb65b0-6a81-4952-9a8d-66350ba7f5f0": {
+          "type": "icons",
+          "settings": {
+            "title": "Profile",
+            "subtitle": "",
+            "tooltip_info": "",
+            "labels_style": "inline",
+            "icon_1_label": "Watermelon",
+            "icon_2_label": "Lemon",
+            "icon_3_label": "Coffee",
+            "icon_4_label": "Chocolate",
+            "icon_5_label": "",
+            "icon_6_label": "",
+            "icon_7_label": "",
+            "icon_8_label": "",
+            "hide_block_if": false,
+            "collapsible": false,
+            "opened_by_default": false,
+            "layout": "compact",
+            "text_color": "rgba(0,0,0,0)",
+            "bg_color": "rgba(0,0,0,0)",
+            "darken_header": true
+          }
+        },
+        "template--17735872774444__b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0-16786394951c28a51f-3": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_price": true,
+            "show_quantity_selector": true,
+            "show_preorder": false,
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": false,
+            "color_text_buttons": "rgba(0,0,0,0)",
+            "color_accent_buttons": "rgba(0,0,0,0)",
+            "style_buttons": "solid"
+          }
+        },
+        "12241b58-102e-4024-b774-6c3a9241e68e": {
+          "type": "space",
+          "settings": {}
+        },
+        "86756364-288e-4f97-9d7b-88bb4907fc79": {
+          "type": "pickup_availability",
+          "settings": {
+            "style": "extended",
+            "layout": "boxed",
+            "text_color": "rgba(0,0,0,0)",
+            "bg_color": "rgba(0,0,0,0)",
+            "darken_header": true
+          }
+        }
+      },
+      "block_order": [
+        "space_NPAUR8",
+        "space_KxaMiX",
+        "space_q6gQkz",
+        "vendor_t8HaN7",
+        "template--17735872774444__b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0-16786394951c28a51f-0",
+        "936c65b8-79c9-4814-9cd5-e8e531cd0faa",
+        "description_CNyJNh",
+        "space_xYFyi4",
+        "template--17735872774444__b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0-16786394951c28a51f-2",
+        "0acb65b0-6a81-4952-9a8d-66350ba7f5f0",
+        "template--17735872774444__b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0-16786394951c28a51f-3",
+        "12241b58-102e-4024-b774-6c3a9241e68e",
+        "86756364-288e-4f97-9d7b-88bb4907fc79"
+      ],
+      "disabled": true,
+      "settings": {
+        "product": "",
+        "gallery_ratio": "0.666667",
+        "other_media_ratio": "natural",
+        "video_fit": true,
+        "gallery_fit": true,
+        "show_border": false,
+        "gallery_card_design": false,
+        "gallery_padding": 0,
+        "gallery_pagination": "dots",
+        "enable_zoom": false,
+        "enable_video_looping": false,
+        "enable_video_autoplay": false,
+        "disable_parallax": false,
+        "default_to_first_variant": true
+      }
+    },
+    "products_list_DYeMYE": {
+      "type": "products-list",
+      "blocks": {
+        "price_rx7zEx": {
+          "type": "price",
+          "settings": {}
+        },
+        "title_TC6Ta3": {
+          "type": "title",
+          "settings": {}
+        },
+        "quick_buy_mwDpfR": {
+          "type": "quick_buy",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "price_rx7zEx",
+        "title_TC6Ta3",
+        "quick_buy_mwDpfR"
+      ],
+      "disabled": true,
+      "name": "t:sections.local-extra-words.settings_schema.product-card.products-list.name",
+      "settings": {
+        "heading": "Best Sellers",
+        "subheading": "Loved by 1,000+ tea drinkers” trust badge for credibility",
+        "section_heading_layout": "section-heading--center",
+        "style": "grid",
+        "layout_desktop": "four-columns",
+        "layout_mobile": "grid-palm-1",
+        "product_list": [],
+        "color_background_main": "rgba(0,0,0,0)",
+        "color_text_main": "rgba(0,0,0,0)",
+        "color_button_main": "rgba(0,0,0,0)",
+        "color_borders_main": "rgba(0,0,0,0)",
+        "color_shadow_main": "rgba(0,0,0,0)",
+        "color_hide_borders": false,
+        "color_hide_shadow": false,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "1534374b-3a00-438e-b17c-516ae6133bc5": {
+      "type": "featured-collection",
+      "blocks": {
+        "template--17735872774444__1534374b-3a00-438e-b17c-516ae6133bc5-167967581293113931-0": {
+          "type": "price",
+          "settings": {}
+        },
+        "template--17735872774444__1534374b-3a00-438e-b17c-516ae6133bc5-167967581293113931-1": {
+          "type": "title",
+          "settings": {}
+        },
+        "template--17735872774444__1534374b-3a00-438e-b17c-516ae6133bc5-167967581293113931-2": {
+          "type": "quick_buy",
+          "settings": {}
+        },
+        "1bbdd25f-64b8-4686-a889-6cfd1261acc7": {
+          "type": "local_availability",
+          "settings": {}
+        },
+        "icons_ELmB3r": {
+          "type": "icons",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--17735872774444__1534374b-3a00-438e-b17c-516ae6133bc5-167967581293113931-0",
+        "template--17735872774444__1534374b-3a00-438e-b17c-516ae6133bc5-167967581293113931-1",
+        "template--17735872774444__1534374b-3a00-438e-b17c-516ae6133bc5-167967581293113931-2",
+        "1bbdd25f-64b8-4686-a889-6cfd1261acc7",
+        "icons_ELmB3r"
+      ],
+      "settings": {
+        "heading": "Just Arrived",
+        "subheading": "",
+        "show_view_all": true,
+        "section_heading_layout": "section-heading--center",
+        "style": "slider",
+        "layout_desktop": "four-columns",
+        "layout_mobile": "grid-palm-1",
+        "products_number": 8,
+        "collection": "not-wine",
+        "collection_1": "frontpage",
+        "collection_2": "",
+        "collection_3": "",
+        "color_background_main": "rgba(0,0,0,0)",
+        "color_text_main": "rgba(0,0,0,0)",
+        "color_button_main": "rgba(0,0,0,0)",
+        "color_borders_main": "rgba(0,0,0,0)",
+        "color_shadow_main": "rgba(0,0,0,0)",
+        "color_hide_borders": false,
+        "color_hide_shadow": false,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "text_columns_icons_wwXWwk": {
+      "type": "text-columns-icons",
+      "blocks": {
+        "image_tGyk94": {
+          "type": "image",
+          "settings": {
+            "icon": "tree",
+            "title": "Ethical Sourcing",
+            "caption": "",
+            "link": "",
+            "open_in_new_window": false,
+            "color_background_main": "rgba(0,0,0,0)",
+            "color_icons_main": "rgba(0,0,0,0)",
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_ihyhnV": {
+          "type": "image",
+          "settings": {
+            "icon": "ecological",
+            "title": "Handcrafted Blends",
+            "caption": "",
+            "link": "",
+            "open_in_new_window": false,
+            "color_background_main": "rgba(0,0,0,0)",
+            "color_icons_main": "rgba(0,0,0,0)",
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_qy9rqG": {
+          "type": "image",
+          "settings": {
+            "icon": "box",
+            "title": "Premium Packaging",
+            "caption": "",
+            "link": "",
+            "open_in_new_window": false,
+            "color_background_main": "rgba(0,0,0,0)",
+            "color_icons_main": "rgba(0,0,0,0)",
+            "seo_h_tag": "h3"
+          }
+        },
+        "image_Hm9PPm": {
+          "type": "image",
+          "settings": {
+            "icon": "organic",
+            "title": "7-Day Freshness Guarantee",
+            "caption": "",
+            "link": "",
+            "open_in_new_window": false,
+            "color_background_main": "rgba(0,0,0,0)",
+            "color_icons_main": "rgba(0,0,0,0)",
+            "seo_h_tag": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "image_tGyk94",
+        "image_ihyhnV",
+        "image_qy9rqG",
+        "image_Hm9PPm"
+      ],
+      "name": "t:sections.text-columns-with-icons.name",
+      "settings": {
+        "heading": "Why Choose Us",
+        "subheading": "",
+        "section_heading_layout": "section-heading--center",
+        "style": "slider",
+        "layout": "grid-4 grid-portable-3 grid-lap-2",
+        "border_radius": 200,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "seo_h_tag": "h2",
+        "section_visibility": "always"
+      }
+    },
+    "be32f909-3da7-4ba0-b3b3-e74903d3be8e": {
+      "type": "rich-text",
+      "blocks": {
+        "9f07be90-6603-4948-bc96-10d235d9511d": {
+          "type": "space",
+          "settings": {
+            "height": "20px"
+          }
+        },
+        "template--17735872774444__be32f909-3da7-4ba0-b3b3-e74903d3be8e-1679923251d08135c8-0": {
+          "type": "title",
+          "settings": {
+            "title": "Wrapped in Stories, Gifted with Love",
+            "title_size": "h2",
+            "seo_h_tag": "h2"
+          }
+        },
+        "template--17735872774444__be32f909-3da7-4ba0-b3b3-e74903d3be8e-1679923251d08135c8-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Curated tea experiences for those who matter most</p>",
+            "text_size": "regular"
+          }
+        },
+        "template--17735872774444__be32f909-3da7-4ba0-b3b3-e74903d3be8e-1679923251d08135c8-2": {
+          "type": "button",
+          "settings": {
+            "button_label": "LEARN MORE",
+            "link": "",
+            "open_in_new_window": false,
+            "button_size": "large",
+            "button_style": "outline"
+          }
+        },
+        "c88cece9-db2a-4910-aeae-20f76d8e279f": {
+          "type": "space",
+          "settings": {
+            "height": "20px"
+          }
+        }
+      },
+      "block_order": [
+        "9f07be90-6603-4948-bc96-10d235d9511d",
+        "template--17735872774444__be32f909-3da7-4ba0-b3b3-e74903d3be8e-1679923251d08135c8-0",
+        "template--17735872774444__be32f909-3da7-4ba0-b3b3-e74903d3be8e-1679923251d08135c8-1",
+        "template--17735872774444__be32f909-3da7-4ba0-b3b3-e74903d3be8e-1679923251d08135c8-2",
+        "c88cece9-db2a-4910-aeae-20f76d8e279f"
+      ],
+      "settings": {
+        "height": "regular",
+        "image": "shopify://shop_images/Instagram.jpg",
+        "image_position": "right",
+        "image_crop": false,
+        "width": "100",
+        "text_alignment": "horizontal-center",
+        "text_alignment_vertical": "middle",
+        "spacing": "large",
+        "is_fullwidth": false,
+        "section_background_color": "rgba(0,0,0,0)",
+        "section_background_gradient": "",
+        "descrease_margin": false,
+        "remove_margin": false,
+        "color_background_main": "#eae9e4",
+        "color_text_main": "rgba(0,0,0,0)",
+        "color_accent_main": "#ffa000",
+        "color_borders_main": "rgba(0,0,0,0)",
+        "color_shadow_main": "rgba(0,0,0,0)",
+        "color_hide_borders": true,
+        "color_hide_shadow": false,
+        "section_visibility": "always"
+      }
+    },
+    "f226bcf8-83fe-462f-83cb-8959244f3ee0": {
+      "type": "content-toggles",
+      "blocks": {
+        "template--17735872774444__f226bcf8-83fe-462f-83cb-8959244f3ee0-1678701157d9d9dab7-0": {
+          "type": "text",
+          "settings": {
+            "title": "WINE TASTING",
+            "subtitle": "Thu Apr 24th 6.00pm - 8.00pm",
+            "icon": "time",
+            "button_label": "REGISTER",
+            "button_link": "",
+            "body": "<p>Write some useful information about your shipping details</p><p>Link to your <a href=\"#\">shipping policy</a>.</p>",
+            "hide_block_if": false
+          }
+        },
+        "template--17735872774444__f226bcf8-83fe-462f-83cb-8959244f3ee0-1678701157d9d9dab7-1": {
+          "type": "text",
+          "settings": {
+            "title": "Free cooking class",
+            "subtitle": "Thu Jun 24th 6.00pm - 8.00pm",
+            "icon": "time",
+            "button_label": "REGISTER",
+            "button_link": "",
+            "body": "<p>Let your customers know if you offer free delivery for certain types of orders</p><p>Link to your <a href=\"#\">offers page</a>.</p>",
+            "hide_block_if": false
+          }
+        },
+        "template--17735872774444__f226bcf8-83fe-462f-83cb-8959244f3ee0-1678701157d9d9dab7-2": {
+          "type": "text",
+          "settings": {
+            "title": "WINE TASTING",
+            "subtitle": "Thu Aug 11th 6.00pm - 8.00pm",
+            "icon": "time",
+            "button_label": "REGISTER",
+            "button_link": "",
+            "body": "<p>Show customers how much time they have for testing your products</p><p>Link to your <a href=\"#\">returns policy</a>.</p>",
+            "hide_block_if": false
+          }
+        }
+      },
+      "block_order": [
+        "template--17735872774444__f226bcf8-83fe-462f-83cb-8959244f3ee0-1678701157d9d9dab7-0",
+        "template--17735872774444__f226bcf8-83fe-462f-83cb-8959244f3ee0-1678701157d9d9dab7-1",
+        "template--17735872774444__f226bcf8-83fe-462f-83cb-8959244f3ee0-1678701157d9d9dab7-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Upcoming Events",
+        "subheading": "",
+        "section_heading_layout": "section-heading--left",
+        "open_first": false,
+        "toggle_size": "small",
+        "form_enable": false,
+        "form_title": "Contact form",
+        "seo_h_tag": "h2"
+      }
+    },
+    "2079dead-5e3b-4956-ab28-d1887eab0d72": {
+      "type": "testimonials",
+      "blocks": {
+        "template--17735872774444__2079dead-5e3b-4956-ab28-d1887eab0d72-1674718090c9b664f7-0": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "JOHN SMITH",
+            "author_title": "Happy Customer",
+            "quote": "<p>I have been a customer of Lively Wines for years and have always been impressed with the quality and variety of wines they offer. The staff is knowledgeable and always willing to help me find the perfect bottle for any occasion.</p>"
+          }
+        },
+        "template--17735872774444__2079dead-5e3b-4956-ab28-d1887eab0d72-1674718090c9b664f7-1": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "JANE BROTHER",
+            "author_title": "",
+            "quote": "<p>I recently visited Lively Wines for the first time and was blown away by the selection and prices. The staff was incredibly helpful and guided me through the process of finding the perfect wine for my dinner party. I will definitely be back!</p>"
+          }
+        },
+        "23f0687f-aa51-44cf-9b3d-b58a470c6fd0": {
+          "type": "testimonial",
+          "settings": {
+            "author_name": "MARIO & LUIGI",
+            "author_title": "",
+            "quote": "<p>As a wine enthusiast, I have high standards for the wines I buy. Lively Wines never disappoints - their selection is top-notch and their staff is always happy to answer any questions I have.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "template--17735872774444__2079dead-5e3b-4956-ab28-d1887eab0d72-1674718090c9b664f7-0",
+        "template--17735872774444__2079dead-5e3b-4956-ab28-d1887eab0d72-1674718090c9b664f7-1",
+        "23f0687f-aa51-44cf-9b3d-b58a470c6fd0"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Testimonials",
+        "subheading": "",
+        "section_heading_layout": "section-heading--left",
+        "quote_font": "newsreader_i3",
+        "quote_font_size": 41,
+        "quote_line_height": 1.1,
+        "content_alignment": "center",
+        "color_background_main": "#2f4659",
+        "color_text_main": "#e5e0dd",
+        "color_borders_main": "#fcf9f2",
+        "color_shadow_main": "rgba(0,0,0,0)",
+        "color_hide_borders": false,
+        "color_hide_shadow": false,
+        "section_background_color": "#211f1d",
+        "section_background_gradient": "",
+        "section_heading_color": "rgba(0,0,0,0)",
+        "remove_margin": false,
+        "seo_h_tag": "h2"
+      }
+    }
+  },
+  "order": [
+    "flex_slideshow_RJBww7",
+    "featured-collection",
+    "flex_grid_gXtjyj",
+    "flex_grid_WBE7X6",
+    "marquee_EBWWPL",
+    "abfa230d-50b4-4cc2-aa0e-1f44cc2cadc5",
+    "0041ce80-adec-4e21-8d11-f6f18343a1dc",
+    "image_wnng7N",
+    "text_columns_images_LpMnAW",
+    "b3436e50-62e3-4b54-ad9f-3bb4b2d8e5e0",
+    "products_list_DYeMYE",
+    "1534374b-3a00-438e-b17c-516ae6133bc5",
+    "text_columns_icons_wwXWwk",
+    "be32f909-3da7-4ba0-b3b3-e74903d3be8e",
+    "f226bcf8-83fe-462f-83cb-8959244f3ee0",
+    "2079dead-5e3b-4956-ab28-d1887eab0d72"
+  ]
+}

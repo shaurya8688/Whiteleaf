@@ -1,0 +1,79 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "t:sections.refactor_words.labels.footer_group",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "footer-2": {
+          "type": "text",
+          "settings": {
+            "title": "Visit Us",
+            "size": "h5",
+            "content": "<p>Arcisstraße 21, <br/>80333 München, <br/>Germany</p><p></p><p><strong>Store Hours</strong><br/>Sun: Closed<br/>Mon-Fri: 9:00 - 17:00<br/>Sat: 10:00 - 13:00</p>",
+            "show_social_icons": false,
+            "enable_follow_on_shop": true
+          }
+        },
+        "9a268d43-4724-4bd0-9719-f1ba14612992": {
+          "type": "menu",
+          "settings": {
+            "title": "Quick Links",
+            "menu": "footer",
+            "open_in_new_window": false
+          }
+        },
+        "c3c79878-3dc5-46be-9a19-113d06a7044d": {
+          "type": "text",
+          "settings": {
+            "title": "Follow",
+            "size": "h5",
+            "content": "<p>Join our social community and stay up-to-date with the latest news, events, and promotions!</p>",
+            "show_social_icons": true,
+            "enable_follow_on_shop": true
+          }
+        },
+        "newsletter_thhfzN": {
+          "type": "newsletter",
+          "settings": {
+            "title": "Newsletter"
+          }
+        },
+        "f84ff6d4-a7d1-4b8f-9ffe-73f02a5dabf6": {
+          "type": "payment",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "only_show_custom_icons": false
+          }
+        }
+      },
+      "block_order": [
+        "footer-2",
+        "9a268d43-4724-4bd0-9719-f1ba14612992",
+        "c3c79878-3dc5-46be-9a19-113d06a7044d",
+        "newsletter_thhfzN",
+        "f84ff6d4-a7d1-4b8f-9ffe-73f02a5dabf6"
+      ],
+      "settings": {
+        "layout": "grid-4 grid-portable-2 grid-lap-1",
+        "show_locale_selector": true,
+        "show_country_selector": true,
+        "remove_margin": false,
+        "seo_h_tag": "h4"
+      }
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}
